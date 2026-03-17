@@ -1,0 +1,25 @@
+{
+  "name": "starpm-remotion",
+  "version": "1.0.0",
+  "description": "StarPM brand animations built with Remotion",
+  "scripts": {
+    "start": "npx remotion studio src/index.ts",
+    "build:datapm": "npx remotion render src/index.ts DataPMDemo out/datapm-demo.mp4",
+    "build:intro": "npx remotion render src/index.ts StarPMIntro out/starpm-intro.mp4",
+    "build:all": "npm run build:datapm && npm run build:intro"
+  },
+  "keywords": ["remotion", "starpm", "datapm", "animation"],
+  "author": "StarPM",
+  "license": "MIT",
+  "dependencies": {
+    "@remotion/bundler": "^4.0.436",
+    "@remotion/cli": "^4.0.436",
+    "@remotion/renderer": "^4.0.436",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "remotion": "^4.0.436",
+    "typescript": "^5.9.3"
+  }
+}
